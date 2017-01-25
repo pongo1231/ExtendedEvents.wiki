@@ -6,7 +6,6 @@ All these get called on the client-side.
 
 ## Player
 
-***
 ### `ee:onPlayerSpawn`
 
 Called when the internal event `playerSpawned` gets called.
@@ -44,72 +43,6 @@ Called when the player's health changes.
 Passes: `currentHealth, previousHealth`
 
 ***
-### `ee:onPlayerDead`
-
-Called when the player dies.
-
-Passes: `previousHealth`
-
-***
-## Vehicle
-
-***
-### `ee:onPlayerEnterVehicle`
-
-Called when the player enters a vehicle.
-
-Passes: `car`
-
-***
-### `ee:onPlayerExitVehicle`
-
-Called when the player exits a vehicle.
-
-Passes: `previousCar`
-
-***
-### *`ee:onPlayerDriving`
-
-Called when the player vehicle's speed is above 0.
-
-Passes: `car, speed`
-
-***
-### `ee:onVehicleBodyHealthChange`
-
-Called when the player vehicle's body health changes.
-
-Passes: `car, currentBodyHealth, previousBodyHealth`
-
-***
-### `ee:onVehicleEngineHealthChange`
-
-Called when the player vehicle's engine health changes.
-
-Passes: `car, currentEngineHealth, previousEngineHealth`
-
-***
-### `ee:onPlayerStartHonking`
-
-Called when the player starts honking in a vehicle.
-
-Passes: `car`
-
-***
-### *`ee:onPlayerHonking`
-
-Called when the player honks in a vehicle.
-
-Passes: `car`
-
-***
-### `ee:onPlayerStopHonking`
-
-Called when the player stops honking in a vehicle.
-
-Passes: `car`
-
-***
 ### `ee:onPlayerStartWanted`
 
 Called when the player just got a wanted level.
@@ -129,3 +62,68 @@ Passes: `wantedLevel`
 Called when the player just lost their wanted level.
 
 Passes: `previousWantedLevel`
+
+***
+### `ee:onPlayerDead`
+
+Called when the player dies.
+
+Passes: `previousHealth`
+
+***
+## Vehicle
+
+### `ee:onPlayerEnterVehicle`
+
+Called when the player enters a vehicle.
+
+Passes: `vehicle`
+
+***
+### `ee:onPlayerExitVehicle`
+
+Called when the player exits a vehicle.
+
+Passes: `previousVehicle`
+
+***
+### *`ee:onPlayerDriving`
+
+Called when the player vehicle's speed is above 0.
+
+Passes: `vehicle, speed`
+
+***
+### `ee:onVehicleBodyHealthChange`
+
+Called when the player vehicle's body health changes.
+
+Passes: `vehicle, currentBodyHealth, previousBodyHealth`
+
+***
+### `ee:onVehicleEngineHealthChange`
+
+Called when the player vehicle's engine health changes.
+
+Passes: `vehicle, currentEngineHealth, previousEngineHealth`
+
+***
+### `ee:onPlayerStartHonking`
+
+Called when the player starts honking in a vehicle.
+
+Passes: `vehicle`
+
+***
+### *`ee:onPlayerHonking`
+
+Called when the player honks in a vehicle.
+
+Passes: `vehicle`
+
+***
+### `ee:onPlayerStopHonking`
+
+Called when the player stops honking in a vehicle.
+
+Passes: `vehicle`
