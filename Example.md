@@ -1,9 +1,9 @@
-`AddEventHandler("ee:onPlayerDead", function(prevHealth)
+`AddEventHandler("ee:onPlayerDead", function(prevHealth)`
 
-	Citizen.CreateThread(function()
+	`Citizen.CreateThread(function()`
 
-		TriggerEvent("chatMessage", "", {0, 0, 0}, "You are ded!")
+		`TriggerEvent("chatMessage", "", {0, 0, 0}, "You are ded!")`
 
-	end)
+	`end)`
 
-end)`
+`end)`
