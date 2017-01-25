@@ -1,5 +1,7 @@
 # Events
 
+All these get called on the client-side.
+
 **\* - This event will be called every tick as long as the event happens. Your code should be executed in a seperate thread.**
 
 ## Player
