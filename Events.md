@@ -23,7 +23,7 @@ Called when the player spawns on the server the first time.
 Passes: `spawn`
 
 ***
-### *`ee:onPlayerMoving`
+### *`ee:onPlayerMove`
 
 Called when the player's speed is above 0.
 
@@ -108,3 +108,24 @@ Passes: `car`
 Called when the player stops honking in a vehicle.
 
 Passes: `car`
+
+***
+### `ee:onPlayerStartWanted`
+
+Called when the player just got a wanted level.
+
+Passes: `wantedLevel`
+
+***
+### *`ee:onPlayerWanted`
+
+Called when the player has a wanted level.
+
+Passes: `wantedLevel`
+
+***
+### `ee:onPlayerStopWanted`
+
+Called when the player just lost their wanted level.
+
+Passes: `previousWantedLevel`
